@@ -1,0 +1,70 @@
+body {
+  background: #f4f6fa;
+  color: #202938;
+}
+
+.page-heading {
+  text-align: center;
+}
+
+.eyebrow {
+  color: #5267a8;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.card {
+  border-radius: 14px;
+}
+
+.table {
+  min-width: 650px;
+}
+
+.table th {
+  white-space: nowrap;
+  text-align: center;
+}
+
+.table td {
+  text-align: center;
+}
+
+.table td.student-name {
+  text-align: left;
+  white-space: nowrap;
+}
+
+.editable-score {
+  cursor: pointer;
+  min-width: 90px;
+}
+
+.editable-score:hover {
+  background: #eef3ff;
+}
+
+.editable-score:focus {
+  outline: 2px solid #7188d8;
+  outline-offset: -2px;
+}
+
+.score-input {
+  min-width: 65px;
+  text-align: center;
+}
+
+.grade-badge {
+  display: inline-block;
+  min-width: 30px;
+  padding: 4px 9px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+.grade-A { background: #d8f3e3; color: #176b3a; }
+.grade-B { background: #dceafe; color: #2456a5; }
+.grade-C { background: #fff0c2; color: #805b00; }
+.grade-D { background: #ffe1c7; color: #91470b; }
+.grade-F { background: #f9dada; color: #a32626; }
